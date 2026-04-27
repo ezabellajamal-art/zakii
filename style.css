@@ -1,0 +1,48 @@
+/* Element selector */
+body {
+    font-family: Arial;
+    background: linear-gradient(to right, #e3f2fd, #ffffff); 
+    background-image: url(dark.jpeg);
+   background-size: cover;
+    color: white;
+    font-style: normal;
+}
+
+/* Class selector */
+.nav {
+    background-color: #333;
+    padding: 10px;
+}
+
+/* Descendant selector */
+.nav a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+
+/* Hover effect */
+.nav a:hover {
+    color: yellow;
+}
+
+/* ID selector */
+#main-title {
+    color: darkblue;
+}
+
+/* Group selector */
+h1, p {
+    text-align: left;
+}
+
+/* Another class */
+.box {
+    border: 1px solid black;
+    padding: 10px;
+}
+footer{
+    text-align: center;
+    background-color: rgb(15, 15, 15);
+    color:#ffffff;
+}
